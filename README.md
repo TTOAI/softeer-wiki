@@ -20,6 +20,7 @@
 ### 미션별 정리 (풀이 과정, 막힌 점, 배운 점)
 
 - [W1M0](missions/w1m0.md)
+- [W1M1](missions/w1m1.md)
 - [W1M2](missions/w1m2.md)
 - [W1M3](missions/w1m3.md)
 
